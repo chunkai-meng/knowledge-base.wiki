@@ -1,17 +1,23 @@
-# Getting Started
+# Django
 
+## Admin
+* [[Admin 自定义选项字段的选项|Admin 自定义选项字段的选项]]
+
+## DRF
 * [[Link Text|Deploy_Django_Project]]
     * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
 * [[CORS Problem|Django CORS Problem]]
 
-## Migration Guide
+
+
+## Python
 
 * [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 * [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 
-## Communication
+## 
 
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
 * [Ask a question](http://stackoverflow.com/search?q=kingfisher)
