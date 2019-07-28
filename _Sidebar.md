@@ -2,6 +2,19 @@
 
 ## Admin
 * [[Admin 自定义选项字段的选项|Admin 自定义选项字段的选项]]
+* [[Django Admin 按月份筛选|Django Admin 按月份筛选]]
+* [[Show Table in Admin Change Page|Show Table in Admin Change Page]]
+* [[Some Amazing Django Admin Techniques|Some Amazing Django Admin Techniques]]
+
+## Deployment
+* [[Deploy_Django_Project|Deploy_Django_Project]]
+
+
+## Model and Queryset
+* [[QuerySet 查询集总结|QuerySet 查询集总结]]
+* [[QuerySet|QuerySet]]
+* [[如何检查模型中某个字段发生改变|如何检查模型中某个字段发生改变]]
+
 
 ## DRF
 * [[Link Text|Deploy_Django_Project]]
@@ -29,7 +42,3 @@
 * [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
 
 
-作者：EyreFree
-链接：https://juejin.im/post/5a3216c8f265da43333e6b54
-来源：掘金
-著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
