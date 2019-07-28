@@ -1,6 +1,6 @@
 # Getting Started
 
-* [Getting Started with Kingfisher](Admin 自定义选项字段的选项EditNew Page)
+* [[Link Text|Deploy_Django_Project]]
     * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
