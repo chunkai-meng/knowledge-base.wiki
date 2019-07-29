@@ -6,6 +6,7 @@
 * [[Show Table in Admin Change Page|Show Table in Admin Change Page]]
 * [[Some Amazing Django Admin Techniques|Some Amazing Django Admin Techniques]]
 
+
 ## Deployment
 * [[Deploy_Django_Project|Deploy_Django_Project]]
 
@@ -32,13 +33,11 @@
 * [[Github Badge|Github Badge]]
 
 
+## Information
+
+* [Change Log](https://github.com/chunkai-meng/knowledge-base/wiki/master/CHANGELOG.md)
 * [FAQ](https://github.com/chunkai-meng/knowledge-base/wiki/FAQ)
 * [Ask a question](http://stackoverflow.com/search?q=kingfisher)
 * [Submit an issue](https://github.com/chunkai-meng/knowledge-base/issues/new)
 * [Open a pull request](https://github.com/chunkai-meng/knowledge-base/compare)
-
-## Information
-
-* [Change Log](https://github.com/chunkai-meng/knowledge-base/wiki/master/CHANGELOG.md)
-
 
