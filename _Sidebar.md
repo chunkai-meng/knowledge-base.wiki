@@ -17,10 +17,7 @@
 
 
 ## DRF
-* [[Link Text|Deploy_Django_Project]]
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [[Customizing JWT response from django-rest-framework-simplejwt|Customizing JWT response from django-rest-framework-simplejwt]]
 * [[CORS Problem|Django CORS Problem]]
 
 
