@@ -2,11 +2,11 @@
 
 1. To show a beautiful percentage chart in *List Display* & *Change Page*
 
-![Change List](Some Amazing Django Admin Techniques.assets/eDoUk.jpg)
+![Change List](media/eDoUk.jpg)
 
 
 
-![change](Some Amazing Django Admin Techniques.assets/image-20190504190600785.png)
+![change](media/image-20190504190600785.png)
 
 Model
 

@@ -14,19 +14,19 @@ I want the Project's Add & Change pages can create or edit the Project's fields 
 
    Add a link to **Original Chang Page** and use original link to go to the customized **Change Page**
 
-   ![Pasted_Image_8_05_19__6_01_PM](Show Table in Admin Change Page.assets/Pasted_Image_8_05_19__6_01_PM.png)
+   ![Pasted_Image_8_05_19__6_01_PM](media/Pasted_Image_8_05_19__6_01_PM.png)
 
 
 
 2. **Original Change Page**
 
-   ![Pasted_Image_9_05_19__10_41_AM](Show Table in Admin Change Page.assets/Pasted_Image_9_05_19__10_41_AM.png)
+   ![Pasted_Image_9_05_19__10_41_AM](media/Pasted_Image_9_05_19__10_41_AM.png)
 
    
 
 3. New **Customized Change Page** for inline adding use
 
-   ![Pasted_Image_8_05_19__5_45_PM](Show Table in Admin Change Page.assets/Pasted_Image_8_05_19__5_45_PM.png)
+   ![Pasted_Image_8_05_19__5_45_PM](media/Pasted_Image_8_05_19__5_45_PM.png)
 
 
 
