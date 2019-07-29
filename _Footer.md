@@ -1,1 +1,1 @@
-[[Django|Django Home]] - [[Django REST Framework|Django REST Framework Home]] - [FAQ](https://github.com/FAQ) - [[Python Home|Python Home]]
+[[Django|Django Home]] - [[Django REST Framework|Django REST Framework Home]] - [[Python Home|Python Home]]
