@@ -4,7 +4,7 @@ Problem Desc:
 Django works as an API backend, frontend use VUE.
 The request was blocked by CORS policy because the header doesn't involve 'Access-Control-Allow-Origin'.
 
-![](./Django CORS Problem.assets/15554720745855.png)
+![](media/15554720745855.png)
 
 
 
