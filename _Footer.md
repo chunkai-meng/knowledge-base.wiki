@@ -1,1 +1,1 @@
-[[Django|Django Home]] - [[Django REST Framework Home|Django REST Framework Home]] - [[Python Home|Python Home]]
+[[Django Home|Django Home]] - [[Django REST Framework Home|Django REST Framework Home]] - [[Python Home|Python Home]]
